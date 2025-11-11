@@ -1,0 +1,322 @@
+/* =======================
+   RESET BÁSICO
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =======================
+   GERAL
+======================= */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #121212;
+    color: #f0f0f0;
+    padding: 0;
+    margin: 0;
+}
+
+/* =======================
+   CABEÇALHO
+======================= */
+header {
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    border-bottom: 2px solid #e50914;
+}
+
+header img {
+    height: 60px;
+    object-fit: contain;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+header li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+header li a:hover {
+    color: #e50914;
+}
+
+/* =======================
+   CONTEÚDO PRINCIPAL
+======================= */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+    animation-delay: 0.3s;
+}
+
+h1,
+h2 {
+    color: #e50914;
+    font-size: 2em;
+    margin-bottom: 20px;
+    border-left: 8px solid #e50914;
+    padding-left: 15px;
+}
+
+/* =======================
+   TEXTOS E PARÁGRAFOS
+======================= */
+main p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    line-height: 1.7;
+    text-align: justify;
+    background-color: #1a1a1a;
+    padding: 15px;
+    border-left: 4px solid #e50914;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+main p:hover {
+    background-color: #2c2c2c;
+    cursor: default;
+}
+
+/* =======================
+   LISTAS
+======================= */
+ol {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+ol li::before {
+    content: "• ";
+    color: #ffffff;
+}
+
+/* =======================
+   IMAGENS
+======================= */
+.foto {
+    width: 200px;
+    border-radius: 50%;
+    margin: 20px auto;
+    display: block;
+    box-shadow: 0 0 20px rgba(229, 9, 20, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.foto:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(229, 9, 20, 0.7);
+}
+
+/* =======================
+   GALERIAS
+======================= */
+.galeria,
+.galeria-playlist {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.galeria img,
+.galeria-playlist img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(229, 9, 20, 0.2);
+}
+
+.galeria-playlist img {
+    border-radius: 50%;
+    border: 3px solid #e50914;
+}
+
+.galeria img:hover,
+.galeria-playlist img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(229, 9, 20, 0.6);
+}
+
+/* =======================
+   PLAYER DO SPOTIFY
+======================= */
+iframe {
+    border-radius: 12px;
+    margin: 20px 0;
+    box-shadow: 0 0 25px rgba(229, 9, 20, 0.3);
+}
+
+/* =======================
+   BOTÃO VOLTAR
+======================= */
+.botao-voltar {
+    display: inline-block;
+    background-color: #e50914;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: 30px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.botao-voltar:hover {
+    background-color: #b00710;
+    animation: pulse 1s infinite;
+}
+
+/* =======================
+   CURIOSIDADES RÁPIDAS
+======================= */
+h2 {
+    color: #e50914;
+    font-size: 2em;
+    margin-bottom: 20px;
+    border-left: 8px solid #e50914;
+    padding-left: 15px;
+}
+
+ol {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #e50914;
+    box-shadow: 0 0 15px rgba(229, 9, 20, 0.15);
+    transition: background-color 0.3s ease;
+}
+
+ol:hover {
+    background-color: #2c2c2c;
+}
+
+ol li {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+ol li::before {
+    content: "-  ";
+    color: #e50914;
+    font-weight: bold;
+}
+
+ol li b {
+    color: #ffffff;
+}
+
+/* =======================
+   GALERIA DE CURIOSIDADES
+======================= */
+.galeria-curiosidades {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.galeria-curiosidades img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(229, 9, 20, 0.25);
+    border: 2px solid #1a1a1a;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeria-curiosidades img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(229, 9, 20, 0.7);
+    border-color: #e50914;
+}
+
+/* =======================
+   RESPONSIVIDADE
+======================= */
+@media (max-width: 768px) {
+    .galeria-curiosidades img {
+        width: 150px;
+        height: 150px;
+    }
+
+    ol li {
+        font-size: 1rem;
+    }
+}
+
+
+
+/* =======================
+   ANIMAÇÕES
+======================= */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* =======================
+   RESPONSIVIDADE
+======================= */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    header ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .foto {
+        width: 150px;
+    }
+
+    .galeria img,
+    .galeria-playlist img {
+        width: 140px;
+        height: 140px;
+    }
+}
